@@ -1,0 +1,4 @@
+npm create vite@latest Vaanilai
+npm install tailwindcss @tailwind/vite
+npm install react-icons
+npm install i18next react-i18next
